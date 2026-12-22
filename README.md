@@ -10,6 +10,8 @@
 
 When a model scores suspiciously well, I wonder, *did it see the test data?* I built [Spliv](https://github.com/zorox06/holdout-audit) to check. With [SupportLens](https://github.com/zorox06/supportlens), I’m exploring when an AI agent should hand a question to a human.
 
+<a href="https://github.com/zorox06/holdout-audit"><img width="100%" src="./assets/leakage.svg" alt="Animated demo: one test sample also appears in the training set. Spliv flags the overlap, and the repaired split comes back clean." /></a>
+
 ## <img src="./assets/pad.svg" width="30" alt=""> &nbsp;Selected projects
 
 <p align="center">
@@ -68,6 +70,8 @@ When a model scores suspiciously well, I wonder, *did it see the test data?* I b
 ## <img src="./assets/gem.svg" width="28" alt=""> &nbsp;Side quests
 
 What happens if you borrow a rating system from chess and put it on a badminton court? [Strivo](https://striv0.vercel.app) tracks live scores, tournament brackets and Elo ratings. [Here’s the scoring code](https://github.com/zorox06/strivo).
+
+<a href="https://github.com/zorox06/strivo"><img width="100%" src="./assets/rally.svg" alt="A chess pawn and a knight play badminton. Both start at 500 Elo; the pawn wins and they finish on 520 and 480." /></a>
 
 I also built [GATE Mock Lab](https://github.com/zorox06/gate-mock-lab) for timed exam practice and [Schoolday](https://github.com/zorox06/school-erp) for teachers, students and families.
 
