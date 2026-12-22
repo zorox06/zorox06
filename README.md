@@ -69,7 +69,7 @@ When a model scores suspiciously well, I wonder, *did it see the test data?* I b
 
 ## <img src="./assets/gem.svg" width="28" alt=""> &nbsp;Side quests
 
-What happens if you borrow a rating system from chess and put it on a badminton court? [Strivo](https://striv0.vercel.app) tracks live scores, tournament brackets and Elo ratings. [Here’s the scoring code](https://github.com/zorox06/strivo).
+I’m rated 1800 on [chess.com](https://www.chess.com/member/akshaiee). What happens if you borrow a rating system from chess and put it on a badminton court? [Strivo](https://striv0.vercel.app) tracks live scores, tournament brackets and Elo ratings. [Here’s the scoring code](https://github.com/zorox06/strivo).
 
 <a href="https://github.com/zorox06/strivo"><img width="100%" src="./assets/rally.svg" alt="A chess pawn and a knight play badminton. Both start at 500 Elo; the pawn wins and they finish on 520 and 480." /></a>
 
