@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 126" width="720" height="252" role="img"><title>Datawise AI · In-browser CSV analysis</title>
+<style>@media(prefers-reduced-motion:no-preference){.tw{animation:tw 2s ease-in-out infinite alternate}.tw2{animation:tw 1.6s -1s ease-in-out infinite alternate-reverse}.bob{animation:bob 3s steps(4) infinite alternate}@keyframes tw{from{opacity:.28}to{opacity:1}}@keyframes bob{to{transform:translateY(-2px)}}}</style>
+<clipPath id="frame"><rect width="360" height="126" rx="7"/></clipPath>
+<g clip-path="url(#frame)">
+<defs><linearGradient id="bg"><stop stop-color="#17152e"/><stop offset="1" stop-color="#54355f"/></linearGradient></defs><path fill="url(#bg)" d="M0 0h360v126H0z"/>
+<defs><path id="spark" fill="#fff8cf" d="M0-3h1v2h2v1H1v2H0V0h-2v-1h2z"/></defs>
+<use xlink:href="#spark" transform="translate(245 29) scale(0.45)" class="tw"/>
+<use xlink:href="#spark" transform="translate(258 14) scale(0.85)" class="tw"/>
+<use xlink:href="#spark" transform="translate(302 29) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(268 25) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(327 37) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(308 69) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(238 73) scale(0.6)" class="tw"/>
+<path fill="#ffbe70" d="M245 0v126M218 21h142" fill-opacity="0" stroke="#ffbe70" stroke-opacity=".1"/>
+<path fill="#ffbe70" d="M272 0v126M218 48h142" fill-opacity="0" stroke="#ffbe70" stroke-opacity=".1"/>
+<path fill="#ffbe70" d="M299 0v126M218 75h142" fill-opacity="0" stroke="#ffbe70" stroke-opacity=".1"/>
+<path fill="#ffbe70" d="M326 0v126M218 102h142" fill-opacity="0" stroke="#ffbe70" stroke-opacity=".1"/>
+<g class="bob">
+<path fill="#141126" d="M271.5 29h45v4.5h-45zM267 33.5h4.5v4.5h-4.5zM271.5 33.5h45v4.5h-45zM316.5 33.5h4.5v4.5h-4.5zM262.5 38h4.5v4.5h-4.5zM267 38h54v4.5h-54zM321 38h4.5v4.5h-4.5zM262.5 42.5h4.5v4.5h-4.5zM267 42.5h36v4.5h-36zM303 42.5h13.5v4.5h-13.5zM316.5 42.5h4.5v4.5h-4.5zM321 42.5h4.5v4.5h-4.5zM262.5 47h4.5v4.5h-4.5zM267 47h36v4.5h-36zM303 47h9v4.5h-9zM312 47h9v4.5h-9zM321 47h4.5v4.5h-4.5zM262.5 51.5h4.5v4.5h-4.5zM267 51.5h31.5v4.5h-31.5zM298.5 51.5h4.5v4.5h-4.5zM303 51.5h4.5v4.5h-4.5zM307.5 51.5h4.5v4.5h-4.5zM312 51.5h9v4.5h-9zM321 51.5h4.5v4.5h-4.5zM262.5 56h4.5v4.5h-4.5zM267 56h9v4.5h-9zM276 56h9v4.5h-9zM285 56h9v4.5h-9zM294 56h4.5v4.5h-4.5zM298.5 56h22.5v4.5h-22.5zM321 56h4.5v4.5h-4.5zM262.5 60.5h4.5v4.5h-4.5zM267 60.5h4.5v4.5h-4.5zM271.5 60.5h4.5v4.5h-4.5zM276 60.5h4.5v4.5h-4.5zM280.5 60.5h13.5v4.5h-13.5zM294 60.5h27v4.5h-27zM321 60.5h4.5v4.5h-4.5zM262.5 65h4.5v4.5h-4.5zM267 65h4.5v4.5h-4.5zM271.5 65h36v4.5h-36zM307.5 65h9v4.5h-9zM316.5 65h4.5v4.5h-4.5zM321 65h4.5v4.5h-4.5zM262.5 69.5h4.5v4.5h-4.5zM267 69.5h27v4.5h-27zM294 69.5h9v4.5h-9zM303 69.5h4.5v4.5h-4.5zM307.5 69.5h9v4.5h-9zM316.5 69.5h4.5v4.5h-4.5zM321 69.5h4.5v4.5h-4.5zM262.5 74h4.5v4.5h-4.5zM267 74h13.5v4.5h-13.5zM280.5 74h9v4.5h-9zM289.5 74h4.5v4.5h-4.5zM294 74h9v4.5h-9zM303 74h4.5v4.5h-4.5zM307.5 74h9v4.5h-9zM316.5 74h4.5v4.5h-4.5zM321 74h4.5v4.5h-4.5zM262.5 78.5h4.5v4.5h-4.5zM267 78.5h4.5v4.5h-4.5zM271.5 78.5h9v4.5h-9zM280.5 78.5h4.5v4.5h-4.5zM285 78.5h9v4.5h-9zM294 78.5h4.5v4.5h-4.5zM298.5 78.5h9v4.5h-9zM307.5 78.5h4.5v4.5h-4.5zM312 78.5h9v4.5h-9zM321 78.5h4.5v4.5h-4.5zM262.5 83h4.5v4.5h-4.5zM267 83h54v4.5h-54zM321 83h4.5v4.5h-4.5zM267 87.5h54v4.5h-54zM285 92h18v4.5h-18zM276 96.5h36v4.5h-36zM276 101h36v4.5h-36z" />
+<path fill="#372552" d="M271.5 28.5h45v4.5h-45zM267 33h54v4.5h-54zM267 37.5h36v4.5h-36zM316.5 37.5h4.5v4.5h-4.5zM267 42h36v4.5h-36zM312 42h9v4.5h-9zM267 46.5h31.5v4.5h-31.5zM303 46.5h4.5v4.5h-4.5zM312 46.5h9v4.5h-9zM267 51h9v4.5h-9zM285 51h9v4.5h-9zM298.5 51h22.5v4.5h-22.5zM267 55.5h4.5v4.5h-4.5zM276 55.5h4.5v4.5h-4.5zM294 55.5h27v4.5h-27zM271.5 60h36v4.5h-36zM316.5 60h4.5v4.5h-4.5zM267 64.5h27v4.5h-27zM303 64.5h4.5v4.5h-4.5zM316.5 64.5h4.5v4.5h-4.5zM267 69h13.5v4.5h-13.5zM289.5 69h4.5v4.5h-4.5zM303 69h4.5v4.5h-4.5zM316.5 69h4.5v4.5h-4.5zM267 73.5h4.5v4.5h-4.5zM280.5 73.5h4.5v4.5h-4.5zM294 73.5h4.5v4.5h-4.5zM307.5 73.5h4.5v4.5h-4.5zM267 78h54v4.5h-54zM285 87h18v4.5h-18z" />
+<path fill="#ffbe70" d="M271.5 24h45v4.5h-45zM267 28.5h4.5v4.5h-4.5zM316.5 28.5h4.5v4.5h-4.5zM262.5 33h4.5v4.5h-4.5zM321 33h4.5v4.5h-4.5zM262.5 37.5h4.5v4.5h-4.5zM303 37.5h13.5v4.5h-13.5zM321 37.5h4.5v4.5h-4.5zM262.5 42h4.5v4.5h-4.5zM303 42h9v4.5h-9zM321 42h4.5v4.5h-4.5zM262.5 46.5h4.5v4.5h-4.5zM298.5 46.5h4.5v4.5h-4.5zM307.5 46.5h4.5v4.5h-4.5zM321 46.5h4.5v4.5h-4.5zM262.5 51h4.5v4.5h-4.5zM276 51h9v4.5h-9zM294 51h4.5v4.5h-4.5zM321 51h4.5v4.5h-4.5zM262.5 55.5h4.5v4.5h-4.5zM271.5 55.5h4.5v4.5h-4.5zM280.5 55.5h13.5v4.5h-13.5zM321 55.5h4.5v4.5h-4.5zM262.5 60h4.5v4.5h-4.5zM267 60h4.5v4.5h-4.5zM307.5 60h9v4.5h-9zM321 60h4.5v4.5h-4.5zM262.5 64.5h4.5v4.5h-4.5zM294 64.5h9v4.5h-9zM307.5 64.5h9v4.5h-9zM321 64.5h4.5v4.5h-4.5zM262.5 69h4.5v4.5h-4.5zM280.5 69h9v4.5h-9zM294 69h9v4.5h-9zM307.5 69h9v4.5h-9zM321 69h4.5v4.5h-4.5zM262.5 73.5h4.5v4.5h-4.5zM271.5 73.5h9v4.5h-9zM285 73.5h9v4.5h-9zM298.5 73.5h9v4.5h-9zM312 73.5h9v4.5h-9zM321 73.5h4.5v4.5h-4.5zM262.5 78h4.5v4.5h-4.5zM321 78h4.5v4.5h-4.5zM267 82.5h54v4.5h-54zM276 96h36v4.5h-36z" />
+<path fill="#b583ee" d="M276 91.5h36v4.5h-36z" />
+</g>
+<use xlink:href="#spark" transform="translate(255 35) scale(1.5)" class="tw2"/>
+<use xlink:href="#spark" transform="translate(337 94) scale(1)" class="tw"/>
+<path fill="#ffbe70" d="M21 21h6v6h-6z" />
+<text x="34" y="29" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="12" fill="#ffbe70" letter-spacing="1.4">TYPESCRIPT  /  NEXT.JS</text>
+<text x="19" y="72" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="34" fill="#fff8f2" letter-spacing="-.8">Datawise AI</text>
+<text x="21" y="101" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="16" fill="#ece7ff" >In-browser CSV analysis</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 126" width="720" height="252" role="img"><title>SupportLens · Answers with citations</title>
+<style>@media(prefers-reduced-motion:no-preference){.tw{animation:tw 2s ease-in-out infinite alternate}.tw2{animation:tw 1.6s -1s ease-in-out infinite alternate-reverse}.bob{animation:bob 3s steps(4) infinite alternate}@keyframes tw{from{opacity:.28}to{opacity:1}}@keyframes bob{to{transform:translateY(-2px)}}}</style>
+<clipPath id="frame"><rect width="360" height="126" rx="7"/></clipPath>
+<g clip-path="url(#frame)">
+<defs><linearGradient id="bg"><stop stop-color="#17152e"/><stop offset="1" stop-color="#362a6b"/></linearGradient></defs><path fill="url(#bg)" d="M0 0h360v126H0z"/>
+<defs><path id="spark" fill="#fff8cf" d="M0-3h1v2h2v1H1v2H0V0h-2v-1h2z"/></defs>
+<use xlink:href="#spark" transform="translate(299 13) scale(0.85)" class="tw"/>
+<use xlink:href="#spark" transform="translate(306 12) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(245 114) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(244 80) scale(0.45)" class="tw"/>
+<use xlink:href="#spark" transform="translate(250 6) scale(0.45)" class="tw"/>
+<use xlink:href="#spark" transform="translate(284 114) scale(0.6)" class="tw"/>
+<use xlink:href="#spark" transform="translate(259 103) scale(0.45)" class="tw"/>
+<path fill="#b49cff" d="M245 0v126M218 21h142" fill-opacity="0" stroke="#b49cff" stroke-opacity=".1"/>
+<path fill="#b49cff" d="M272 0v126M218 48h142" fill-opacity="0" stroke="#b49cff" stroke-opacity=".1"/>
+<path fill="#b49cff" d="M299 0v126M218 75h142" fill-opacity="0" stroke="#b49cff" stroke-opacity=".1"/>
+<path fill="#b49cff" d="M326 0v126M218 102h142" fill-opacity="0" stroke="#b49cff" stroke-opacity=".1"/>
+<g class="bob">
+<path fill="#141126" d="M294 29h4.5v4.5h-4.5zM289.5 33.5h13.5v4.5h-13.5zM294 38h4.5v4.5h-4.5zM271.5 42.5h49.5v4.5h-49.5zM267 47h4.5v4.5h-4.5zM271.5 47h49.5v4.5h-49.5zM321 47h4.5v4.5h-4.5zM262.5 51.5h4.5v4.5h-4.5zM267 51.5h58.5v4.5h-58.5zM325.5 51.5h4.5v4.5h-4.5zM262.5 56h4.5v4.5h-4.5zM267 56h9v4.5h-9zM276 56h40.5v4.5h-40.5zM316.5 56h9v4.5h-9zM325.5 56h4.5v4.5h-4.5zM258 60.5h4.5v4.5h-4.5zM262.5 60.5h4.5v4.5h-4.5zM267 60.5h4.5v4.5h-4.5zM271.5 60.5h49.5v4.5h-49.5zM321 60.5h4.5v4.5h-4.5zM325.5 60.5h4.5v4.5h-4.5zM330 60.5h4.5v4.5h-4.5zM258 65h4.5v4.5h-4.5zM262.5 65h4.5v4.5h-4.5zM267 65h4.5v4.5h-4.5zM271.5 65h9v4.5h-9zM280.5 65h9v4.5h-9zM289.5 65h13.5v4.5h-13.5zM303 65h9v4.5h-9zM312 65h9v4.5h-9zM321 65h4.5v4.5h-4.5zM325.5 65h4.5v4.5h-4.5zM330 65h4.5v4.5h-4.5zM258 69.5h4.5v4.5h-4.5zM262.5 69.5h4.5v4.5h-4.5zM267 69.5h4.5v4.5h-4.5zM271.5 69.5h9v4.5h-9zM280.5 69.5h9v4.5h-9zM289.5 69.5h13.5v4.5h-13.5zM303 69.5h9v4.5h-9zM312 69.5h9v4.5h-9zM321 69.5h4.5v4.5h-4.5zM325.5 69.5h4.5v4.5h-4.5zM330 69.5h4.5v4.5h-4.5zM258 74h4.5v4.5h-4.5zM262.5 74h4.5v4.5h-4.5zM267 74h4.5v4.5h-4.5zM271.5 74h49.5v4.5h-49.5zM321 74h4.5v4.5h-4.5zM325.5 74h4.5v4.5h-4.5zM330 74h4.5v4.5h-4.5zM262.5 78.5h4.5v4.5h-4.5zM267 78.5h9v4.5h-9zM276 78.5h40.5v4.5h-40.5zM316.5 78.5h9v4.5h-9zM325.5 78.5h4.5v4.5h-4.5zM262.5 83h4.5v4.5h-4.5zM267 83h58.5v4.5h-58.5zM325.5 83h4.5v4.5h-4.5zM267 87.5h4.5v4.5h-4.5zM271.5 87.5h49.5v4.5h-49.5zM321 87.5h4.5v4.5h-4.5zM271.5 92h49.5v4.5h-49.5zM276 96.5h13.5v4.5h-13.5zM276 101h4.5v4.5h-4.5z" />
+<path fill="#352364" d="M276 51h40.5v4.5h-40.5zM258 55.5h4.5v4.5h-4.5zM271.5 55.5h49.5v4.5h-49.5zM330 55.5h4.5v4.5h-4.5zM258 60h4.5v4.5h-4.5zM271.5 60h9v4.5h-9zM289.5 60h13.5v4.5h-13.5zM312 60h9v4.5h-9zM330 60h4.5v4.5h-4.5zM258 64.5h4.5v4.5h-4.5zM271.5 64.5h9v4.5h-9zM289.5 64.5h13.5v4.5h-13.5zM312 64.5h9v4.5h-9zM330 64.5h4.5v4.5h-4.5zM258 69h4.5v4.5h-4.5zM271.5 69h49.5v4.5h-49.5zM330 69h4.5v4.5h-4.5zM276 73.5h40.5v4.5h-40.5z" />
+<path fill="#b49cff" d="M294 24h4.5v4.5h-4.5zM289.5 28.5h13.5v4.5h-13.5zM294 33h4.5v4.5h-4.5zM280.5 60h9v4.5h-9zM303 60h9v4.5h-9zM280.5 64.5h9v4.5h-9zM303 64.5h9v4.5h-9z" />
+<path fill="#fff5df" d="M271.5 37.5h49.5v4.5h-49.5zM267 42h4.5v4.5h-4.5zM321 42h4.5v4.5h-4.5zM262.5 46.5h4.5v4.5h-4.5zM325.5 46.5h4.5v4.5h-4.5zM262.5 51h4.5v4.5h-4.5zM325.5 51h4.5v4.5h-4.5zM262.5 55.5h4.5v4.5h-4.5zM325.5 55.5h4.5v4.5h-4.5zM262.5 60h4.5v4.5h-4.5zM325.5 60h4.5v4.5h-4.5zM262.5 64.5h4.5v4.5h-4.5zM325.5 64.5h4.5v4.5h-4.5zM262.5 69h4.5v4.5h-4.5zM325.5 69h4.5v4.5h-4.5zM262.5 73.5h4.5v4.5h-4.5zM325.5 73.5h4.5v4.5h-4.5zM262.5 78h4.5v4.5h-4.5zM325.5 78h4.5v4.5h-4.5zM267 82.5h4.5v4.5h-4.5zM321 82.5h4.5v4.5h-4.5zM271.5 87h49.5v4.5h-49.5zM276 91.5h13.5v4.5h-13.5zM276 96h4.5v4.5h-4.5z" />
+<path fill="#a69af1" d="M271.5 42h49.5v4.5h-49.5zM267 46.5h58.5v4.5h-58.5zM267 51h9v4.5h-9zM316.5 51h9v4.5h-9zM267 55.5h4.5v4.5h-4.5zM321 55.5h4.5v4.5h-4.5zM267 60h4.5v4.5h-4.5zM321 60h4.5v4.5h-4.5zM267 64.5h4.5v4.5h-4.5zM321 64.5h4.5v4.5h-4.5zM267 69h4.5v4.5h-4.5zM321 69h4.5v4.5h-4.5zM267 73.5h9v4.5h-9zM316.5 73.5h9v4.5h-9zM267 78h58.5v4.5h-58.5zM271.5 82.5h49.5v4.5h-49.5z" />
+</g>
+<use xlink:href="#spark" transform="translate(255 35) scale(1.5)" class="tw2"/>
+<use xlink:href="#spark" transform="translate(337 94) scale(1)" class="tw"/>
+<path fill="#b49cff" d="M21 21h6v6h-6z" />
+<text x="34" y="29" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="12" fill="#b49cff" letter-spacing="1.4">LANGGRAPH  /  GEMINI</text>
+<text x="19" y="72" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="34" fill="#fff8f2" letter-spacing="-.8">SupportLens</text>
+<text x="21" y="101" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="16" fill="#ece7ff" >Answers with citations</text>
+</g></svg>
