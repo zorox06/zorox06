@@ -78,3 +78,5 @@ I also built [GATE Mock Lab](https://github.com/zorox06/gate-mock-lab) for timed
 <p align="center"><a href="https://www.linkedin.com/in/akshaysekharb"><strong>Connect on LinkedIn</strong></a> &nbsp; ✦ &nbsp; <a href="https://github.com/zorox06/zorox06/issues/new"><strong>Ask a question</strong></a></p>
 
 <img src="./assets/roof.svg" alt="A pixel cat on a rooftop in Hyderabad" width="100%" />
+
+<!-- activity check -->
